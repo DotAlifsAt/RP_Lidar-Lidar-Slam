@@ -1,5 +1,9 @@
 scan_matcher:
   ros__parameters:
+    base_frame: "base_link"
+    laser_frame: "laser"
+    map_frame: "map"
+    odom_frame_id: "odom" 
     global_frame_id: "map"
     robot_frame_id: "base_link"
     registration_method: "NDT"
